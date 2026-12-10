@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaPay | Painel Financeiro</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonte Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Folha de estilos separada -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-slate-100 text-slate-900 antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Menu Lateral / Topo Mobile -->
+    <aside class="nexa-sidebar bg-slate-950 text-white w-full lg:w-64 lg:min-h-screen flex flex-col justify-between p-5 lg:p-6 shrink-0">
+      <div>
+        <div class="flex items-center justify-between lg:justify-start gap-3 mb-5 lg:mb-8">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-indigo-600 flex items-center justify-center font-bold text-lg text-white">
+              N
+            </div>
+            <div>
+              <span class="font-bold text-base tracking-tight block leading-tight">NexaPay</span>
+              <span class="text-[11px] text-slate-400">MENU PRINCIPAL</span>
+            </div>
+          </div>
+          <span class="lg:hidden text-xs font-semibold bg-indigo-500/20 text-indigo-300 px-2.5 py-1 rounded-full">
+            Conta Ativa
+          </span>
+        </div>
+
+        <nav class="flex lg:flex-col gap-2 overflow-x-auto pb-2 lg:pb-0" aria-label="Navegação principal">
+          <a href="#" class="nav-item active flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium whitespace-nowrap">
+            <span>Painel Financeiro</span>
+          </a>
+          <a href="#" class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-400 hover:text-white whitespace-nowrap">
+            <span>Cartões</span>
+          </a>
+          <a href="#" class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-400 hover:text-white whitespace-nowrap">
+            <span>Histórico de Transações</span>
+          </a>
+          <a href="#" class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-400 hover:text-white whitespace-nowrap">
+            <span>Segurança</span>
+          </a>
+          <a href="#" class="nav-item flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-400 hover:text-white whitespace-nowrap">
+            <span>Configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:block space-y-4 pt-6 border-t border-slate-800">
+        <div class="bg-slate-900 rounded-xl p-3.5 border border-slate-800">
+          <p class="text-xs font-semibold text-white">Central de ajuda</p>
+          <p class="text-[11px] text-slate-400 mt-0.5">Estamos aqui para ajudar.</p>
+          <a href="#" class="inline-block mt-2 text-xs font-semibold text-indigo-400 hover:text-indigo-300">
+            Acessar suporte
+          </a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-indigo-600 flex items-center justify-center text-xs font-bold">
+            MF
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-white leading-tight">Matheus Fernandes</p>
+            <p class="text-[11px] text-slate-400">Conta NexaPay • Perfil pessoal</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <main class="flex-1 p-5 sm:p-7 lg:p-9 max-w-6xl mx-auto w-full space-y-6">
+
+      <!-- Cabeçalho da Tela -->
+      <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-indigo-600">PAINEL FINANCEIRO</p>
+          <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-0.5">Visão geral da conta</h1>
+          <p class="text-sm text-slate-500 mt-1">Olá! Veja como estão suas finanças hoje.</p>
+        </div>
+        <span class="text-xs text-slate-500 bg-white border border-slate-200 px-3 py-1.5 rounded-full self-start sm:self-auto">
+          Atualizado há poucos segundos
+        </span>
+      </header>
+
+      <!-- Saldo Disponível -->
+      <section class="saldo-card rounded-2xl p-6 sm:p-7 text-white shadow-sm">
+        <p class="text-sm font-medium text-indigo-100">Saldo disponível</p>
+        <p class="text-3xl sm:text-4xl font-bold tracking-tight mt-2">R$ 24.680,50</p>
+        <p class="text-xs sm:text-sm text-emerald-300 font-medium mt-2">
+          +8,4% em relação ao mês passado
+        </p>
+      </section>
+
+      <!-- Entradas e Saídas + Movimentações Recentes -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- Entradas e Saídas -->
+        <section class="lg:col-span-6 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">Entradas e saídas</h2>
+              <p class="text-xs text-slate-500">Comparativo dos últimos seis meses</p>
+            </div>
+            <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-lg">
+              6 meses
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-xl bg-emerald-50/70 border border-emerald-100 p-4">
+              <p class="text-xs font-medium text-slate-600">Entradas neste mês</p>
+              <p class="text-xl font-bold text-emerald-700 mt-1.5">R$ 12.450,00</p>
+              <p class="text-xs font-medium text-emerald-600 mt-1">+12,5% em relação a maio</p>
+            </div>
+
+            <div class="rounded-xl bg-rose-50/70 border border-rose-100 p-4">
+              <p class="text-xs font-medium text-slate-600">Saídas neste mês</p>
+              <p class="text-xl font-bold text-rose-700 mt-1.5">R$ 6.780,35</p>
+              <p class="text-xs font-medium text-rose-600 mt-1">-3,2% em relação a maio</p>
+            </div>
+          </div>
+
+          <!-- Barras visuais de comparativo semestrais -->
+          <div class="pt-2 space-y-2.5">
+            <div class="flex items-center justify-between text-xs text-slate-500">
+              <span>Proporção mensal de fluxo</span>
+              <span class="font-medium text-slate-700">Entradas vs. Saídas</span>
+            </div>
+            <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden flex">
+              <div class="bg-emerald-500 h-full" style="width: 65%;"></div>
+              <div class="bg-rose-400 h-full" style="width: 35%;"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Movimentações Recentes -->
+        <section class="lg:col-span-6 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div>
+                <h2 class="text-base font-bold text-slate-900">Movimentações recentes</h2>
+                <p class="text-xs text-slate-500">As três últimas atividades da conta</p>
+              </div>
+              <a href="#" class="text-xs font-semibold text-indigo-600 hover:text-indigo-500">
+                Ver histórico completo &gt;
+              </a>
+            </div>
+
+            <ul class="divide-y divide-slate-100">
+              <li class="py-3 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-full bg-slate-100 text-slate-700 font-semibold text-xs flex items-center justify-center shrink-0">
+                    SP
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-slate-900">Supermercado Primavera</p>
+                    <p class="text-xs text-slate-500">26 jun, 14:32</p>
+                  </div>
+                </div>
+                <span class="text-sm font-semibold text-rose-600 whitespace-nowrap">-R$ 286,40</span>
+              </li>
+
+              <li class="py-3 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 font-semibold text-xs flex items-center justify-center shrink-0">
+                    TR
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-slate-900">Transferência recebida</p>
+                    <p class="text-xs text-slate-500">20 jun, 09:15</p>
+                  </div>
+                </div>
+                <span class="text-sm font-semibold text-emerald-600 whitespace-nowrap">+R$ 1.850,00</span>
+              </li>
+
+              <li class="py-3 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-full bg-amber-100 text-amber-700 font-semibold text-xs flex items-center justify-center shrink-0">
+                    CE
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-slate-900">Conta de energia</p>
+                    <p class="text-xs text-slate-500">25 jun, 18:05</p>
+                  </div>
+                </div>
+                <span class="text-sm font-semibold text-rose-600 whitespace-nowrap">-R$ 198,72</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
